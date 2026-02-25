@@ -11,13 +11,13 @@ public class WebCrawler {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        System.out.println("Enter your URL: ");
+        System.out.print("Enter your URL: ");
         String url = scanner.nextLine();
 
-        System.out.println("Enter the depth of the crawler: ");
+        System.out.print("Enter the depth of the crawler: ");
         final int MAX_DEPTH = scanner.nextInt();
 
-        System.out.println("Enter the number of workers: ");
+        System.out.print("Enter the number of workers: ");
         final int MAX_THREADS = scanner.nextInt();
 
         URLStore urlStore = new URLStore();
